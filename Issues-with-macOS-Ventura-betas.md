@@ -10,7 +10,9 @@ Temporary workaround : You can copy your screensaver manually in `~/Library/Scre
 
 `/System/Library/ExtensionKit/Extensions/Screen Saver.appex` is the one crashing.
 
-Still investigating
+Happens with all 3rd party screen savers tested so far (including Fliqlo and Electric Sheep)
+
+(reported as FB10339801) 
 
 # Screen saver Preview is restarting every few seconds, can't click the Options button
 
@@ -18,5 +20,5 @@ Still investigating
 
 # isPreview bug may be finally fixed ?
 
-Still needs confirmation but looks promising !
+99% confident this bug is finally fixed (init always returning true for isPreview, whether running in fullscreen mode or not)!
 
