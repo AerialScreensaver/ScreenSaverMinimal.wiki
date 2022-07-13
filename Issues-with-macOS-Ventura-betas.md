@@ -16,7 +16,7 @@ Happens with all 3rd party screen savers tested so far (including Fliqlo and Ele
 
 # Screen saver Preview is restarting every few seconds, can't click the Options button
 
-Still investigating
+Still investigating, may only happen with HDR. As a workaround, click "Preview", exit the preview, and you should be able to click now. 
 
 # isPreview bug may be finally fixed ?
 
