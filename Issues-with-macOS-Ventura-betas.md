@@ -2,17 +2,21 @@ This is a list of known bugs and fixes with the underlying changes on macOS Vent
 
 # Cannot install screen saver by double clicking it
 
-Temporary workaround : You can copy your screensaver manually in `~/Library/Screen Savers/` 
+~~Temporary workaround : You can copy your screensaver manually in `~/Library/Screen Savers/`~~ 
 
 (reported as FB10336169)
 
+*This bug is fixed as of macOS Ventura beta 3!*
+
 # Closing a screen saver control sheet crashes Settings extension
 
-`/System/Library/ExtensionKit/Extensions/Screen Saver.appex` is the one crashing.
+~~`/System/Library/ExtensionKit/Extensions/Screen Saver.appex` is the one crashing.~~
 
-Happens with all 3rd party screen savers tested so far (including Fliqlo and Electric Sheep)
+~~Happens with all 3rd party screen savers tested so far (including Fliqlo and Electric Sheep)~~
 
 (reported as FB10339801) 
+
+*This bug is fixed as of macOS Ventura beta 3!*
 
 # Screen saver Preview is restarting every few seconds, can't click the Options button
 
